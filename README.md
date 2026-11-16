@@ -2,7 +2,7 @@
  
 I work in BSA/AML and financial crimes compliance, and I build small tools that take the busywork out of it.
  
-I've spent 15+ years in this field across Chase, PayPal, MUFG Union Bank, Northern Trust, and most recently Bitcoin Depot, a crypto money services business operating in the US, Canada, and Australia. I started there as a senior analyst on a two-person team and grew into Compliance Manager, leading a 6–8 person EDD team. Along the way I owned the EDD and sanctions programs, built our customer risk scoring model, and served as interim ERM lead for just over a year.
+I've spent 15+ years in this field across Chase, PayPal, MUFG Union Bank, Northern Trust, and most recently Bitcoin Depot, a crypto money services business operating in the US, Canada, and Australia. I started there as a senior analyst on a two-person team and grew into Compliance Manager, leading a 6–8 person EDD team. Along the way I owned the EDD and sanctions programs, built our customer risk scoring model, and served as interim ERM lead for just over a year, running the enterprise risk assessment.
  
 ## What I build
  
@@ -33,10 +33,14 @@ My rule for automation in compliance: let it clear the noise, check its work, an
 
 **Third-party risk and ethics**
 
-- **[third-party-due-diligence](https://github.com/angelalara1219/third-party-due-diligence):** risk-based due diligence on resellers, agencies and vendors. It screens each third party and its owners against the sanctions lists from my tracker, scores anti-bribery red flags like government ties, high commissions and offshore payments, assigns a tier, and records every reviewer decision, including documented false-positive clearances. Re-screens every weekday.
-- **[gifts-coi-register](https://github.com/angelalara1219/gifts-coi-register):** a gifts, hospitality and conflicts of interest register in Google Sheets and Apps Script. It applies approval thresholds, stricter rules for government officials, 12-month pattern checks and a gifts-vs-conflicts cross-check, tracks annual attestations, and logs every decision.
+- **[third-party-due-diligence](https://github.com/angelalara1219/third-party-due-diligence):** risk-based due diligence on resellers, agencies, and vendors. It screens each third party and its owners against the sanctions lists from my tracker, scores anti-bribery red flags like government ties, high commissions, and offshore payments, assigns a tier, and records every reviewer decision, including documented false-positive clearances. Re-screens every weekday.
+- **[gifts-coi-register](https://github.com/angelalara1219/gifts-coi-register):** a gifts, hospitality, and conflicts of interest register in Google Sheets and Apps Script. It applies approval thresholds, stricter rules for government officials, 12-month pattern checks, and a gifts-vs-conflicts cross-check. It also tracks annual attestations and logs every decision.
 
-The monitoring tools run on **synthetic data**, and the trackers use only public FinCEN, CSBS, NMLS, and government sanctions list sources. The due diligence and ethics tools use synthetic third parties, employees and decisions. Nothing comes from a former employer, and no real customer data is ever used.
+**Fraud monitoring**
+
+- **[travel-scam-advisory-tracker](https://github.com/angelalara1219/travel-scam-advisory-tracker-):** a weekday log of travel scam warnings from the FBI's IC3 and Australia's Scamwatch, tagged by scam type: airline impersonation, fake customer support numbers, refund and rebooking scams, loyalty point theft, and fake rentals. Travel fraud spikes with disruptions and holidays, so it keeps the full archive back to 2008.
+
+The monitoring tools run on **synthetic data**, and the trackers use only public FinCEN, CSBS, NMLS, government sanctions list, and government scam advisory sources. The due diligence and ethics tools use synthetic third parties, employees, and decisions. Nothing comes from a former employer, and no real customer data is ever used.
  
 ## Tools
  
