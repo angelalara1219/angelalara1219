@@ -39,7 +39,7 @@ My rule for automation in compliance: let it clear the noise, check its work, an
 
 **Fraud monitoring**
 
-- **[travel-scam-advisory-tracker](https://github.com/angelalara1219/travel-scam-advisory-tracker-):** a weekday log of travel scam warnings from the FBI's IC3 and Australia's Scamwatch, tagged by scam type: airline impersonation, fake customer support numbers, refund and rebooking scams, loyalty point theft, and fake rentals. Travel fraud spikes with disruptions and holidays, so it keeps the full archive back to 2008.
+- **[travel-scam-advisory-tracker](https://github.com/angelalara1219/travel-scam-advisory-tracker):** a weekday log of travel scam warnings from the FBI's IC3 and Australia's Scamwatch, tagged by scam type: airline impersonation, fake customer support numbers, refund and rebooking scams, loyalty point theft, and fake rentals. Travel fraud spikes with disruptions and holidays, so it keeps the full archive back to 2008.
 - **[airline-disruption-fraud-monitor](https://github.com/angelalara1219/airline-disruption-fraud-monitor):** how a fraud operations team can detect, triage, and staff for a spike during a flight disruption without burying analysts in good customers. It scores loyalty program activity against explainable rules for account takeover, fake support scams, and refund abuse, and compares standard rules to a "disruption mode" that cuts false positives on stranded travelers.
 
 The monitoring tools run on **synthetic data**, and the trackers use only public FinCEN, CSBS, NMLS, government sanctions list, and government scam advisory sources. The due diligence and ethics tools use synthetic third parties, employees, and decisions. Nothing comes from a former employer, and no real customer data is ever used.
