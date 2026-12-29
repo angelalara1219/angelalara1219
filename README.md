@@ -24,6 +24,7 @@ My rule for automation in compliance: let it clear the noise, check its work, an
 
 - **[edd-customer-risk-scoring](https://github.com/angelalara1219/edd-customer-risk-scoring):** an explainable risk scoring model for EDD customers in the US, Canada, and Australia. Every point comes with a plain-English reason, hard triggers like an unresolved sanctions match set a minimum tier, and overrides need a reason, an approver, and a date. A back-test checks that the customers who were later reported were already rated High.
 - **[sar-str-smr-deadline-tracker](https://github.com/angelalara1219/sar-str-smr-deadline-tracker):** filing deadlines for FinCEN, FINTRAC, and AUSTRAC reports, from 30-day SARs to 24-hour terrorism-financing SMRs. It counts business days around each country's public holidays, flags what's overdue or due soon, and tracks on-time filing by regulator.
+- **[sar-quality-control](https://github.com/angelalara1219/sar-quality-control):** a second-line review of filed SARs. It runs automated checks on every SAR, including the FinCEN key terms from my tracker, picks a sample for a reviewer to read, and separates material findings from non-material ones. When most of the team makes the same mistake, it calls it a process gap instead of a coaching issue.
 
 **Monitoring and investigations**
 
@@ -50,7 +51,7 @@ My rule for automation in compliance: let it clear the noise, check its work, an
 - **[travel-scam-advisory-tracker](https://github.com/angelalara1219/travel-scam-advisory-tracker):** a weekday log of travel scam warnings from the FBI's IC3 and Australia's Scamwatch, tagged by scam type: airline impersonation, fake customer support numbers, refund and rebooking scams, loyalty point theft, and fake rentals. Travel fraud spikes with disruptions and holidays, so it keeps the full archive back to 2008.
 - **[airline-disruption-fraud-monitor](https://github.com/angelalara1219/airline-disruption-fraud-monitor):** how a fraud operations team can detect, triage, and staff for a spike during a flight disruption without burying analysts in good customers. It scores loyalty program activity against explainable rules for account takeover, fake support scams, and refund abuse, and compares standard rules to a "disruption mode" that cuts false positives on stranded travelers.
 
-The monitoring tools run on **synthetic data**, and the trackers use only public FinCEN, CSBS, NMLS, government sanctions list, and government scam advisory sources. The USDT trace uses public court records and public blockchain data. The due diligence and ethics tools use synthetic third parties, employees, and decisions. Nothing comes from a former employer, and no real customer data is ever used.
+The monitoring and SAR quality control tools run on **synthetic data**, and the trackers use only public FinCEN, CSBS, NMLS, government sanctions list, and government scam advisory sources. The USDT trace uses public court records and public blockchain data. The due diligence and ethics tools use synthetic third parties, employees, and decisions. Nothing comes from a former employer, and no real customer data is ever used.
  
 ## Tools
  
